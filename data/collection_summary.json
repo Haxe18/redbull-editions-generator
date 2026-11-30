@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "collection_date": "2026-11-27T15:19:19.081413+00:00",
+        "collection_date": "2026-11-30T17:11:38.222996+00:00",
         "total_countries": 63,
         "changes_detected": [],
         "successful_countries": 63,
@@ -426,7 +426,7 @@
                 "pe-es"
             ],
             "flag_code": "PE",
-            "editions_count": 4,
+            "editions_count": 5,
             "data_file": "pe-es.json"
         },
         "Philippines": {
@@ -536,7 +536,7 @@
                 "ch-fr"
             ],
             "flag_code": "CH",
-            "editions_count": 14,
+            "editions_count": 13,
             "data_file": "ch-de.json"
         },
         "Taiwan": {

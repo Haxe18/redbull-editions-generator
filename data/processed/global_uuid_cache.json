@@ -4716,5 +4716,19 @@
         "flavor_description": "Red Bull Carnaval Edition gives you wings with the vibrant taste of Citrus Fruits",
         "sugarfree": false,
         "fingerprint": "c7bfb41bc06351e273e3be1607321351722538770fcd4e780d9e6738bb5ea97d"
+    },
+    "rrn:content:energy-drinks:5436c81e-e0b1-4f5f-9ae2-85046d74ccad:es-PE": {
+        "name": "Energy Drink Zero",
+        "flavor": "Zero Sugar",
+        "flavor_description": "Zero Calories, 100% Wings",
+        "sugarfree": true,
+        "fingerprint": "19fe3dd88474f2ac9d4438ca74bdcfae6d3b9f99ad432d08f2fd5c8779610899"
+    },
+    "rrn:content:energy-drinks:5436c81e-e0b1-4f5f-9ae2-85046d74ccad:es-ES": {
+        "name": "Energy Drink Zero",
+        "flavor": "Zero Sugar",
+        "flavor_description": "Zero calories, 100% Wings",
+        "sugarfree": true,
+        "fingerprint": "32351791a012bf71b63ec92bfa25c9fdfff1b72c15fd098d64b8c3ec243c4d60"
     }
 }

@@ -66,71 +66,6 @@
             }
         },
         {
-            "id": "rrn:content:energy-drinks:22f260ac-2e6a-4082-9469-3bba2de2b523:de-CH",
-            "header_data": {
-                "content": {
-                    "title": "Sea Blue Edition"
-                },
-                "media": {
-                    "mainImage": {
-                        "imageEssence": {
-                            "imageURL": "https://img.redbull.com/images/{op}/redbullcom/2024/6/17/qgaag5arzjliwudwa1ke/red-bull-sea-blue-edition-image",
-                            "predominantColors": [
-                                {
-                                    "hexColorCode": "#057EC1",
-                                    "percentage": 21.8
-                                },
-                                {
-                                    "hexColorCode": "#DADBDF",
-                                    "percentage": 5.9
-                                },
-                                {
-                                    "hexColorCode": "#5DA7D6",
-                                    "percentage": 2.2
-                                },
-                                {
-                                    "hexColorCode": "#0157A5",
-                                    "percentage": 2.1
-                                },
-                                {
-                                    "hexColorCode": "#F9F7F3",
-                                    "percentage": 0.9
-                                },
-                                {
-                                    "hexColorCode": "#DBE5EB",
-                                    "percentage": 0.9
-                                },
-                                {
-                                    "hexColorCode": "#F4F3EF",
-                                    "percentage": 0.7
-                                }
-                            ]
-                        },
-                        "altText": "Red Bull Sea Blue Edition - image"
-                    }
-                },
-                "reference": {
-                    "externalUrl": "https://www.redbull.com/ch-de/energydrink/red-bull-sea-blue-edition-juneberry"
-                }
-            },
-            "graphql_data": {
-                "data": {
-                    "flavour": "Juneberry",
-                    "standfirst": "Die Red Bull Sea Blue Edition mit dem einzigartigen Geschmack von Juneberry.",
-                    "brandingHexColorCode": "#0072CE",
-                    "image": {
-                        "altText": "Red Bull Sea Blue Edition - image",
-                        "imageEssence": {
-                            "imageURL": "https://img.redbull.com/images/{op}/redbullcom/2024/6/17/qgaag5arzjliwudwa1ke/red-bull-sea-blue-edition-image"
-                        }
-                    },
-                    "reference": {
-                        "externalUrl": "https://www.redbull.com/ch-de/energydrink/red-bull-sea-blue-edition-juneberry"
-                    }
-                }
-            }
-        },
-        {
             "id": "rrn:content:energy-drinks:252c2121-8871-4996-90dd-06d374834ead:de-CH",
             "header_data": {
                 "content": {
@@ -936,5 +871,5 @@
             }
         }
     ],
-    "collection_timestamp": "2026-11-04T13:16:24.400729+00:00"
+    "collection_timestamp": "2026-11-30T17:09:22.019006+00:00"
 }

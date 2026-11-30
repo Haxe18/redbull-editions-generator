@@ -62,6 +62,16 @@
             "product_url": "https://www.redbull.com/es-es/energydrink/products/red-bull-ice-edition-sugarfree"
         },
         {
+            "name": "Energy Drink Zero",
+            "flavor": "Zero Sugar",
+            "flavor_description": "Zero calories, 100% Wings",
+            "sugarfree": true,
+            "color": "#93BFE4",
+            "image_url": "https://img.redbull.com/images/e_trim:1:transparent/c_limit,w_800,h_800/bo_5px_solid_rgb:00000000/redbullcom/2026/11/30/qk6fhb58pdxwxivb0icc/red-bull-zero-energy-drink",
+            "alt_text": "Red Bull Zero Energy Drink",
+            "product_url": "https://www.redbull.com/es-es/energydrink/products/red-bull-zero"
+        },
+        {
             "name": "Energy Drink",
             "flavor": "Energy Drink",
             "flavor_description": "Red Bull Energy Drink is appreciated worldwide by top athletes, busy professionals, university students and travellers on long journeys",
@@ -123,16 +133,16 @@
         }
     ],
     "flag_url": "https://rbds-static.redbull.com/@cosmos/foundation/latest/flags/cosmos-flag-ES.svg",
-    "_raw_hash": "3eddd6a0a2c234d24a4f7c6bac18b7f742c5c6853bb0547be8583ae396888d97",
+    "_raw_hash": "3497315a7ad11b66dcbf579b16d476ab9a4eb735016a61cc81700141668c080e",
     "_corrections_hash": "982b5b28b87baea40f4f39c3e726c7b61b20879c29dddd066545058b6a687914",
     "_flavors_hash": "38240f194dedaaa275e06f0512b1642eb3cd8b1df23ed8e968588c634771c0cd",
     "_translated_editions": [
         {
-            "edition_id": "rrn:content:energy-drinks:1c6d87ba-6fa4-417d-a342-626482b75d50:es-ES",
-            "name": "The Yellow Edition",
-            "flavor": "Sudachi-Lime",
-            "description": "Red Bull Summer Edition gives you wings with a vibrant taste of sudachi and lime.",
-            "product_url": "https://www.redbull.com/es-es/energydrink/products/red-bull-yellow-edition"
+            "edition_id": "rrn:content:energy-drinks:5436c81e-e0b1-4f5f-9ae2-85046d74ccad:es-ES",
+            "name": "Energy Drink Zero",
+            "flavor": "Zero Sugar",
+            "description": "Zero calories, 100% Wings",
+            "product_url": "https://www.redbull.com/es-es/energydrink/products/red-bull-zero"
         }
     ],
     "_edition_fingerprints": {
@@ -142,6 +152,7 @@
         "rrn:content:energy-drinks:2617ce8e-0aa4-48aa-b0ee-735367f31eff:es-ES": "200b361cb0964c99abe0fc94ce220df71f630cfd6584b83434b28547ee4413ce",
         "rrn:content:energy-drinks:42234f27-2f14-48f6-a995-13ddcff7ea24:es-ES": "96a92e326ac7ff1e04e035d987c074bd8f5682eb1507aba052327bc3dd5cdedc",
         "rrn:content:energy-drinks:5380482f-630c-48b1-b366-38b78582b57b:es-ES": "9814d940eb778ff7f705414898ebfa9f07ebd89e49fcea882ee642f337fbaaa4",
+        "rrn:content:energy-drinks:5436c81e-e0b1-4f5f-9ae2-85046d74ccad:es-ES": "32351791a012bf71b63ec92bfa25c9fdfff1b72c15fd098d64b8c3ec243c4d60",
         "rrn:content:energy-drinks:82e096b8-cdbe-425f-ab64-9908419911af:es-ES": "d63d0ff71c0c581f6dc33b44abb9e59e054f3c8a14a590741bf25a5bc995ecc5",
         "rrn:content:energy-drinks:9ed8b16c-83bf-4802-b0d4-fd276f9a5bf7:es-ES": "c828c783b1db36ecabbe616f81f83201472f8169276c0de7d73bdcc9a78615cd",
         "rrn:content:energy-drinks:a87efb73-0db7-4115-b761-0e00fedb86e9:es-ES": "a2c7019736af33719dabcdbe09ce5134d2e6ee9f1c365eea54c80acf5730b9da",
@@ -184,6 +195,12 @@
             "name": "The Ice Edition Sugarfree",
             "flavor": "Iced Vanilla Berry",
             "flavor_description": "A refreshing iced energy drink with notes of Vanilla and berry",
+            "sugarfree": true
+        },
+        "rrn:content:energy-drinks:5436c81e-e0b1-4f5f-9ae2-85046d74ccad:es-ES": {
+            "name": "Energy Drink Zero",
+            "flavor": "Zero Sugar",
+            "flavor_description": "Zero calories, 100% Wings",
             "sugarfree": true
         },
         "rrn:content:energy-drinks:82e096b8-cdbe-425f-ab64-9908419911af:es-ES": {
