@@ -4730,5 +4730,19 @@
         "flavor_description": "Zero calories, 100% Wings",
         "sugarfree": true,
         "fingerprint": "32351791a012bf71b63ec92bfa25c9fdfff1b72c15fd098d64b8c3ec243c4d60"
+    },
+    "rrn:content:energy-drinks:9ed8b16c-83bf-4802-b0d4-fd276f9a5bf7:sq-AL": {
+        "name": "The Winter Edition",
+        "flavor": "Pistachio-Berries",
+        "flavor_description": "Red Bull Winter Edition with the taste of Pistachio & Berries, balanced by a caramel blend with nutty nuances and creamy notes",
+        "sugarfree": false,
+        "fingerprint": "367244665b7c887164b273013669d6ccc052f6833cfe7fdd20789d48120bc0b3"
+    },
+    "rrn:content:energy-drinks:c55e5804-ce3c-4289-8d89-930b6d678501:sq-AL": {
+        "name": "The Pink Edition",
+        "flavor": "White Peach",
+        "flavor_description": "Red Bull Pink Edition: Energy Drink with White Peach taste",
+        "sugarfree": false,
+        "fingerprint": "601f467099690987b63f547dd3d33804e2e2c57850f8656fc5c8c4b1c859a5c4"
     }
 }
