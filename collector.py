@@ -44,6 +44,15 @@ class DataProcessingError(CollectorError):
     """Exception raised for data processing errors."""
 
 
+class IncompleteResourceError(APIError):
+    """Exception raised when the API rejects a resource with HTTP 400.
+
+    The GraphQL API answers 400 for editions whose CMS entry is not finished yet
+    (e.g. missing 'flavour' or 'brandingHexColorCode'). Such an edition is skipped
+    instead of failing the whole country.
+    """
+
+
 # Configure logging
 setup_basic_logging()
 
@@ -285,7 +294,12 @@ class RedBullDataCollector:
         return response
 
     def _retry_request(
-        self, request_func: Callable, *args, identifier: str = "request", **kwargs
+        self,
+        request_func: Callable,
+        *args,
+        identifier: str = "request",
+        raise_on_bad_request: bool = False,
+        **kwargs,
     ) -> Optional[Dict[str, Any]]:
         """Generic retry logic for HTTP requests.
 
@@ -293,10 +307,15 @@ class RedBullDataCollector:
             request_func: Function to call for the request.
             *args: Positional arguments for the request function.
             identifier: Identifier for logging purposes.
+            raise_on_bad_request: Raise IncompleteResourceError on an HTTP 400 that reports missing
+                fields instead of returning None. Any other 400 still returns None.
             **kwargs: Keyword arguments for the request function.
 
         Returns:
             Response data or None if all retries failed.
+
+        Raises:
+            IncompleteResourceError: On an HTTP 400 reporting missing fields when raise_on_bad_request is set.
         """
         for attempt in range(config.MAX_RETRIES + 1):
             try:
@@ -325,6 +344,14 @@ class RedBullDataCollector:
                         err.response.reason,
                     )
                     return None
+                if (
+                    raise_on_bad_request
+                    and err.response.status_code == 400
+                    and "missing one or more of fields" in err.response.text
+                ):
+                    raise IncompleteResourceError(
+                        f"{identifier}: {err.response.text.strip()}"
+                    ) from err
                 # Non-retryable HTTP error
                 self.logger.error(
                     "Error fetching %s: %s %s",
@@ -564,6 +591,9 @@ class RedBullDataCollector:
 
         Returns:
             Filtered GraphQL data or None if request failed.
+
+        Raises:
+            IncompleteResourceError: If the API rejects the edition with HTTP 400.
         """
         params = {"rb3ResourceId": graphql_id, "rb3Schema": "v1:assetInfo"}
 
@@ -574,7 +604,8 @@ class RedBullDataCollector:
             config.GRAPHQL_API_URL,
             params=params,
             timeout=config.TIMEOUT,
-            identifier=f"GraphQL {graphql_id[:20]}...",
+            identifier=f"GraphQL {graphql_id}",
+            raise_on_bad_request=True,
         )
 
         if data:
@@ -958,7 +989,16 @@ class RedBullDataCollector:
                 edition_title = drink.get("content", {}).get("title", "Unknown")
                 self.logger.verbose("  🔍 Fetching: %s", edition_title)
 
-                graphql_data = self.fetch_graphql_details(graphql_id)
+                try:
+                    graphql_data = self.fetch_graphql_details(graphql_id)
+                except IncompleteResourceError as err:
+                    self.logger.warning(
+                        "⏭️  Skipping '%s' for %s: GraphQL rejected the edition (HTTP 400) — %s",
+                        edition_title,
+                        country_name,
+                        err,
+                    )
+                    continue
                 if graphql_data is None:
                     self.logger.error(
                         "Country %s marked as FAILED due to GraphQL API failure",

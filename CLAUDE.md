@@ -181,6 +181,15 @@ Protection lives in `_save_country_data()` — before writing the raw file, comp
   - Uses `self.session` (existing connection pool + retry strategy), 0.5s delay between checks
   - Skip with `--skip-url-verify` flag (faster, but may lose temporarily missing editions)
 
+- **Incomplete Editions — GraphQL HTTP 400**: an edition whose GraphQL request answers HTTP 400 with
+  `missing one or more of fields` in the body is skipped
+  (warning `⏭️ Skipping 'X' for Y: GraphQL rejected the edition (HTTP 400)`), not treated as a country failure.
+  Red Bull lists new editions in the header API before their CMS entry is finished; GraphQL then answers
+  `missing one or more of fields 'brandingHexColorCode', 'flavour', …` (Poland Coconut Edition, 2026-12).
+  The edition appears on the first run after the entry is complete. A known edition that starts answering 400
+  falls under URL Verification above. Implemented via `IncompleteResourceError` and
+  `_retry_request(raise_on_bad_request=True)`; every other GraphQL failure (any other 400, 5xx, timeout) still fails the country
+
 - **Why collector and not processor**: The processor has no raw data (UUID, image URL `{op}` template, GraphQL data) to re-inject a missing edition — it can only work with what the raw file contains
 
 ### Error Handling & Recovery (processor.py)
