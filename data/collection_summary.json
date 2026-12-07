@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "collection_date": "2026-12-02T00:08:45.889444+00:00",
+        "collection_date": "2026-12-07T00:53:01.264486+00:00",
         "total_countries": 63,
         "changes_detected": [],
         "successful_countries": 63,
@@ -462,7 +462,7 @@
                 "ro-ro"
             ],
             "flag_code": "RO",
-            "editions_count": 8,
+            "editions_count": 10,
             "data_file": "ro-ro.json"
         },
         "Serbia": {

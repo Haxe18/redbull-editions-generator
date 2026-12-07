@@ -4744,5 +4744,26 @@
         "flavor_description": "Red Bull Pink Edition: Energy Drink with White Peach taste",
         "sugarfree": false,
         "fingerprint": "601f467099690987b63f547dd3d33804e2e2c57850f8656fc5c8c4b1c859a5c4"
+    },
+    "rrn:content:energy-drinks:41e97cb8-fb1f-41a3-a380-be2a75123e1a:ro-RO": {
+        "name": "The Ice Edition",
+        "flavor": "Vanilla-Fruit",
+        "flavor_description": "Red Bull Vanilla and Fruit with exceptional aromas of Blueberry, Vanilla and refreshing notes of eucalyptus",
+        "sugarfree": false,
+        "fingerprint": "e1d8b5c9090a08c6d210f978d22edf1312acb8bc4ff42b5347762baea764b871"
+    },
+    "rrn:content:energy-drinks:c55e5804-ce3c-4289-8d89-930b6d678501:ro-RO": {
+        "name": "The Peach Edition",
+        "flavor": "White Peach",
+        "flavor_description": "Red Bull Peach with White Peach aroma, subtle notes of citrus peel and floral accents",
+        "sugarfree": false,
+        "fingerprint": "26a6c3fee48a477da2fc5b1549aa41d19167bb07751fa450917f2f1866ac987a"
+    },
+    "rrn:content:energy-drinks:d1d1d618-44df-4237-a7b4-ba2801c1e041:ro-RO": {
+        "name": "The Winter Edition Sugarfree",
+        "flavor": "Pistachio-Berries",
+        "flavor_description": "Red Bull Winter sugarfree with aromas of Pistachio and Forest Fruits, balanced by a caramel mix with subtle nut notes and creamy accents",
+        "sugarfree": true,
+        "fingerprint": "55d31a5f523db0c89dae7440d14bc93c10e632c510bf6b98bebc762fe70c5a0d"
     }
 }

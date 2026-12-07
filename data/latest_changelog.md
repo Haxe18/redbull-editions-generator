@@ -1,15 +1,15 @@
 # Red Bull Editions Processing Changelog
-## 2026-12-02T00:08:47.045270
+## 2026-12-07T00:53:01.969915
 
 ## Summary
 - **Countries processed:** 1
 - **Countries skipped:** 0
 - **Cache hits:** 0
 - **API calls made:** 3
-- **Editions added:** 2
+- **Editions added:** 3
 - **Editions updated:** 0
-- **Editions removed:** 0
-- **Corrections applied:** 0
+- **Editions removed:** 1
+- **Corrections applied:** 1
 - **Corrections failed:** 0
 
 ## 📝 Unused Corrections
@@ -26,7 +26,11 @@ The following corrections were not checked (no matching editions found):
 
 ## Countries Processed
 
-### Albania
+### Romania
 #### Added Editions:
-- **The Pink Edition** - White Peach
-- **The Winter Edition** - Pistachio-Berries
+- **The Ice Edition** - Vanilla-Fruit
+- **The Peach Edition** - White Peach
+- **The Winter Edition Sugarfree** - Pistachio-Berries
+
+#### Removed Editions:
+- **The Summer Edition** - Sudachi Lime

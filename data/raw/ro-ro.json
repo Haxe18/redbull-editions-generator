@@ -191,6 +191,59 @@
             }
         },
         {
+            "id": "rrn:content:energy-drinks:41e97cb8-fb1f-41a3-a380-be2a75123e1a:ro-RO",
+            "header_data": {
+                "content": {
+                    "title": "Vanilie și Fructe"
+                },
+                "media": {
+                    "mainImage": {
+                        "imageEssence": {
+                            "imageURL": "https://img.redbull.com/images/{op}/redbullcom/2026/11/19/sd03ddwgxo50zfuuxhwz/red-bull-iced-edition",
+                            "predominantColors": [
+                                {
+                                    "hexColorCode": "#72C6D1",
+                                    "percentage": 25.2
+                                },
+                                {
+                                    "hexColorCode": "#E3ECEF",
+                                    "percentage": 4.5
+                                },
+                                {
+                                    "hexColorCode": "#E2E6EB",
+                                    "percentage": 3.2
+                                },
+                                {
+                                    "hexColorCode": "#FAF3F5",
+                                    "percentage": 0.7
+                                }
+                            ]
+                        },
+                        "altText": "Red Bull Ice Edition"
+                    }
+                },
+                "reference": {
+                    "externalUrl": "https://www.redbull.com/ro-ro/energydrink/products/red-bull-vanilie-si-fructe"
+                }
+            },
+            "graphql_data": {
+                "data": {
+                    "flavour": "Vanilie și Fructe",
+                    "standfirst": "Red Bull Vanilie și Fructe cu arome excepționale de afine, vanilie și note răcoritoare de eucalipt.",
+                    "brandingHexColorCode": "#53b2c2",
+                    "image": {
+                        "altText": "Red Bull Ice Edition",
+                        "imageEssence": {
+                            "imageURL": "https://img.redbull.com/images/{op}/redbullcom/2026/11/19/sd03ddwgxo50zfuuxhwz/red-bull-iced-edition"
+                        }
+                    },
+                    "reference": {
+                        "externalUrl": "https://www.redbull.com/ro-ro/energydrink/products/red-bull-vanilie-si-fructe"
+                    }
+                }
+            }
+        },
+        {
             "id": "rrn:content:energy-drinks:5436c81e-e0b1-4f5f-9ae2-85046d74ccad:ro-RO",
             "header_data": {
                 "content": {
@@ -394,58 +447,119 @@
             }
         },
         {
-            "id": "rrn:content:energy-drinks:e527f999-b4f8-4204-8bae-c2c6caf33dcc:ro-RO",
+            "id": "rrn:content:energy-drinks:c55e5804-ce3c-4289-8d89-930b6d678501:ro-RO",
             "header_data": {
                 "content": {
-                    "title": "Estival"
+                    "title": "Piersică"
                 },
                 "media": {
                     "mainImage": {
                         "imageEssence": {
-                            "imageURL": "https://img.redbull.com/images/{op}/redbullcom/2026/5/11/lcatknexwk3veyl9mfiw/red-bull-estival",
+                            "imageURL": "https://img.redbull.com/images/{op}/redbullcom/2026/11/19/eysbcrndpcqvlqiif705/red-bull-peach-edition-image",
                             "predominantColors": [
                                 {
-                                    "hexColorCode": "#E5D866",
-                                    "percentage": 21.4
+                                    "hexColorCode": "#E25C94",
+                                    "percentage": 16.4
                                 },
                                 {
-                                    "hexColorCode": "#DECC25",
-                                    "percentage": 4.4
+                                    "hexColorCode": "#D22671",
+                                    "percentage": 9.5
                                 },
                                 {
-                                    "hexColorCode": "#D8E0E7",
-                                    "percentage": 3.5
+                                    "hexColorCode": "#D9E4E9",
+                                    "percentage": 5
                                 },
                                 {
-                                    "hexColorCode": "#BFC8D5",
-                                    "percentage": 2.5
-                                },
-                                {
-                                    "hexColorCode": "#927D5C",
-                                    "percentage": 0.8
+                                    "hexColorCode": "#C1C8D3",
+                                    "percentage": 2.4
                                 }
                             ]
                         },
-                        "altText": "Red Bull Estival"
+                        "altText": "Red Bull Peach Edition - Image"
                     }
                 },
                 "reference": {
-                    "externalUrl": "https://www.redbull.com/ro-ro/energydrink/products/red-bull-estival"
+                    "externalUrl": "https://www.redbull.com/ro-ro/energydrink/products/red-bull-piersica"
                 }
             },
             "graphql_data": {
                 "data": {
-                    "flavour": "Sudachi Lime",
-                    "standfirst": "Aaaripi pentru vara ta: Red Bull Estival cu arome de citrice: lime intens, sudachi acrișor (un fruct citric japonez) și o notă subtilă de pomelo.",
-                    "brandingHexColorCode": "#f2e853",
+                    "flavour": "Piersică albă",
+                    "standfirst": "Red Bull Piersică cu aromă de piersică albă, note subtile de coajă de citrice și accente florale. ",
+                    "brandingHexColorCode": "#E24585",
                     "image": {
-                        "altText": "Red Bull Estival",
+                        "altText": "Red Bull Peach Edition - Image",
                         "imageEssence": {
-                            "imageURL": "https://img.redbull.com/images/{op}/redbullcom/2026/5/11/lcatknexwk3veyl9mfiw/red-bull-estival"
+                            "imageURL": "https://img.redbull.com/images/{op}/redbullcom/2026/11/19/eysbcrndpcqvlqiif705/red-bull-peach-edition-image"
                         }
                     },
                     "reference": {
-                        "externalUrl": "https://www.redbull.com/ro-ro/energydrink/products/red-bull-estival"
+                        "externalUrl": "https://www.redbull.com/ro-ro/energydrink/products/red-bull-piersica"
+                    }
+                }
+            }
+        },
+        {
+            "id": "rrn:content:energy-drinks:d1d1d618-44df-4237-a7b4-ba2801c1e041:ro-RO",
+            "header_data": {
+                "content": {
+                    "title": "Iarnă fără zahăr"
+                },
+                "media": {
+                    "mainImage": {
+                        "imageEssence": {
+                            "imageURL": "https://img.redbull.com/images/{op}/redbullcom/2026/11/19/cvaz8bqthmmwvrvxt7a6/winter-edition",
+                            "predominantColors": [
+                                {
+                                    "hexColorCode": "#B8C85F",
+                                    "percentage": 17.9
+                                },
+                                {
+                                    "hexColorCode": "#B2C662",
+                                    "percentage": 5.5
+                                },
+                                {
+                                    "hexColorCode": "#D8E0E7",
+                                    "percentage": 3.7
+                                },
+                                {
+                                    "hexColorCode": "#CCD2DF",
+                                    "percentage": 2.8
+                                },
+                                {
+                                    "hexColorCode": "#50B0DA",
+                                    "percentage": 1.4
+                                },
+                                {
+                                    "hexColorCode": "#A7BC1C",
+                                    "percentage": 0.9
+                                },
+                                {
+                                    "hexColorCode": "#D2DBB6",
+                                    "percentage": 0.6
+                                }
+                            ]
+                        },
+                        "altText": "Winter Edition"
+                    }
+                },
+                "reference": {
+                    "externalUrl": "https://www.redbull.com/ro-ro/energydrink/products/red-bull-iarna-fara-zahar"
+                }
+            },
+            "graphql_data": {
+                "data": {
+                    "flavour": "Fistic și Fructe de Pădure",
+                    "standfirst": "Red Bull Iarnă fără zahăr cu arome de fistic și fructe de pădure, echilibrate de un mix de caramel cu note subtile de nuci și accente cremoase.   ",
+                    "brandingHexColorCode": "#0a1c43",
+                    "image": {
+                        "altText": "Winter Edition",
+                        "imageEssence": {
+                            "imageURL": "https://img.redbull.com/images/{op}/redbullcom/2026/11/19/cvaz8bqthmmwvrvxt7a6/winter-edition"
+                        }
+                    },
+                    "reference": {
+                        "externalUrl": "https://www.redbull.com/ro-ro/energydrink/products/red-bull-iarna-fara-zahar"
                     }
                 }
             }
@@ -512,5 +626,5 @@
             }
         }
     ],
-    "collection_timestamp": "2026-11-17T14:34:47.639664+00:00"
+    "collection_timestamp": "2026-12-07T00:46:36.165161+00:00"
 }

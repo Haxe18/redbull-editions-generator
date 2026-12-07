@@ -4313,6 +4313,26 @@
                 "product_url": "https://www.redbull.com/ro-ro/energydrink/products/red-bull-afine-canadiene"
             },
             {
+                "name": "The Ice Edition",
+                "flavor": "Vanilla-Fruit",
+                "flavor_description": "Red Bull Vanilla and Fruit with exceptional aromas of Blueberry, Vanilla and refreshing notes of eucalyptus",
+                "sugarfree": false,
+                "color": "#53b2c2",
+                "image_url": "https://img.redbull.com/images/e_trim:1:transparent/c_limit,w_800,h_800/bo_5px_solid_rgb:00000000/redbullcom/2026/11/19/sd03ddwgxo50zfuuxhwz/red-bull-iced-edition",
+                "alt_text": "Red Bull Ice Edition",
+                "product_url": "https://www.redbull.com/ro-ro/energydrink/products/red-bull-vanilie-si-fructe"
+            },
+            {
+                "name": "The Peach Edition",
+                "flavor": "White Peach",
+                "flavor_description": "Red Bull Peach with White Peach aroma, subtle notes of citrus peel and floral accents",
+                "sugarfree": false,
+                "color": "#E24585",
+                "image_url": "https://img.redbull.com/images/e_trim:1:transparent/c_limit,w_800,h_800/bo_5px_solid_rgb:00000000/redbullcom/2026/11/19/eysbcrndpcqvlqiif705/red-bull-peach-edition-image",
+                "alt_text": "Red Bull Peach Edition - Image",
+                "product_url": "https://www.redbull.com/ro-ro/energydrink/products/red-bull-piersica"
+            },
+            {
                 "name": "The Pink Edition Sugarfree",
                 "flavor": "Forest Fruits",
                 "flavor_description": "Red Bull Forest Fruits without sugar: energy drink with savory taste of Forest Fruits",
@@ -4333,14 +4353,14 @@
                 "product_url": "https://www.redbull.com/ro-ro/energydrink/products/red-bull-pepene-rosu"
             },
             {
-                "name": "The Summer Edition",
-                "flavor": "Sudachi Lime",
-                "flavor_description": "Wings for your summer: The Red Bull Summer Edition with citrus flavors: intense lime, sour sudachi, and a subtle note of Pomelo",
-                "sugarfree": false,
-                "color": "#f2e853",
-                "image_url": "https://img.redbull.com/images/e_trim:1:transparent/c_limit,w_800,h_800/bo_5px_solid_rgb:00000000/redbullcom/2026/5/11/lcatknexwk3veyl9mfiw/red-bull-estival",
-                "alt_text": "Red Bull Estival",
-                "product_url": "https://www.redbull.com/ro-ro/energydrink/products/red-bull-estival"
+                "name": "The Winter Edition Sugarfree",
+                "flavor": "Pistachio-Berries",
+                "flavor_description": "Red Bull Winter sugarfree with aromas of Pistachio and Forest Fruits, balanced by a caramel mix with subtle nut notes and creamy accents",
+                "sugarfree": true,
+                "color": "#0a1c43",
+                "image_url": "https://img.redbull.com/images/e_trim:1:transparent/c_limit,w_800,h_800/bo_5px_solid_rgb:00000000/redbullcom/2026/11/19/cvaz8bqthmmwvrvxt7a6/winter-edition",
+                "alt_text": "Winter Edition",
+                "product_url": "https://www.redbull.com/ro-ro/energydrink/products/red-bull-iarna-fara-zahar"
             }
         ],
         "flag_url": "https://rbds-static.redbull.com/@cosmos/foundation/latest/flags/cosmos-flag-RO.svg"
