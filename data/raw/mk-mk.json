@@ -384,7 +384,80 @@
                     }
                 }
             }
+        },
+        {
+            "id": "rrn:content:energy-drinks:ee07f546-521b-51a8-8c34-537a0c6d49af:mk-MK",
+            "header_data": {
+                "content": {
+                    "title": "Cherry Edition Sugarfree"
+                },
+                "media": {
+                    "mainImage": {
+                        "imageEssence": {
+                            "imageURL": "https://img.redbull.com/images/{op}/redbullcom/2026/12/14/ptxgqj9riyhoad2qmni9/red-bull-cherry-edition-sugarfree",
+                            "predominantColors": [
+                                {
+                                    "hexColorCode": "#EEF0F1",
+                                    "percentage": 14.3
+                                },
+                                {
+                                    "hexColorCode": "#FBF9F9",
+                                    "percentage": 7.8
+                                },
+                                {
+                                    "hexColorCode": "#D61E43",
+                                    "percentage": 4.2
+                                },
+                                {
+                                    "hexColorCode": "#E6526D",
+                                    "percentage": 2.5
+                                },
+                                {
+                                    "hexColorCode": "#F4F4F6",
+                                    "percentage": 1.8
+                                },
+                                {
+                                    "hexColorCode": "#50B0D9",
+                                    "percentage": 1.4
+                                },
+                                {
+                                    "hexColorCode": "#FCFCFB",
+                                    "percentage": 1
+                                },
+                                {
+                                    "hexColorCode": "#EEF1F0",
+                                    "percentage": 0.8
+                                },
+                                {
+                                    "hexColorCode": "#6E7273",
+                                    "percentage": 0.6
+                                }
+                            ]
+                        },
+                        "altText": "Red Bull Cherry Edition Sugarfree"
+                    }
+                },
+                "reference": {
+                    "externalUrl": "https://www.redbull.com/mk-mk/energydrink/products/red-bull-cherry-edition-sugarfree"
+                }
+            },
+            "graphql_data": {
+                "data": {
+                    "flavour": "Cherry Sakura",
+                    "standfirst": "Red Bull Cherry Edition: Енергетскиот пијалак со вкус на цреша и ноти на бадем и цвет од цреша.",
+                    "brandingHexColorCode": "#3DA1D1",
+                    "image": {
+                        "altText": "Red Bull Cherry Edition Sugarfree",
+                        "imageEssence": {
+                            "imageURL": "https://img.redbull.com/images/{op}/redbullcom/2026/12/14/ptxgqj9riyhoad2qmni9/red-bull-cherry-edition-sugarfree"
+                        }
+                    },
+                    "reference": {
+                        "externalUrl": "https://www.redbull.com/mk-mk/energydrink/products/red-bull-cherry-edition-sugarfree"
+                    }
+                }
+            }
         }
     ],
-    "collection_timestamp": "2026-10-19T23:27:03.284576+00:00"
+    "collection_timestamp": "2026-12-14T22:38:35.477475+00:00"
 }

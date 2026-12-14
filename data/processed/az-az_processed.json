@@ -2,16 +2,6 @@
     "flag": "🇦🇿",
     "editions": [
         {
-            "name": "The Red Edition",
-            "flavor": "Watermelon",
-            "flavor_description": "Red Bull Red Edition with Watermelon taste",
-            "sugarfree": false,
-            "color": "#e03c31",
-            "image_url": "https://img.redbull.com/images/e_trim:1:transparent/c_limit,w_800,h_800/bo_5px_solid_rgb:00000000/redbullcom/2025/2/25/eijrpoagghu5e23efwlm/red-edition",
-            "alt_text": "Red Bull Red Edition",
-            "product_url": "https://www.redbull.com/az-az/energydrink/products/red-bull-red-edition"
-        },
-        {
             "name": "The Blue Edition",
             "flavor": "Forest Fruits",
             "flavor_description": "Red Bull Blue Edition with Cherry and Forest Fruits taste",
@@ -63,12 +53,11 @@
         }
     ],
     "flag_url": "https://rbds-static.redbull.com/@cosmos/foundation/latest/flags/cosmos-flag-AZ.svg",
-    "_raw_hash": "bee93340197a786c6c4f2680f8c3bc989339dfb8f8dda86120a5a6e7e707bce5",
+    "_raw_hash": "3495b0c38cf980d2b3737d34edd405ef983b2ae163fe508bc79a6dd3075bff6a",
     "_corrections_hash": "982b5b28b87baea40f4f39c3e726c7b61b20879c29dddd066545058b6a687914",
     "_flavors_hash": "38240f194dedaaa275e06f0512b1642eb3cd8b1df23ed8e968588c634771c0cd",
     "_translated_editions": [],
     "_edition_fingerprints": {
-        "rrn:content:energy-drinks:2617ce8e-0aa4-48aa-b0ee-735367f31eff:az-AZ": "513bd65cfcb33e83e5dbac5e4aafba30e254b91bfff6e80e7181e0ed6f209a92",
         "rrn:content:energy-drinks:7b350335-d4f3-419d-9a00-ad1ef9bfe111:az-AZ": "993d3b2fe4290ae8d890452f6bb4596d9415b387cb6fc75bd9ef681df8783101",
         "rrn:content:energy-drinks:82e096b8-cdbe-425f-ab64-9908419911af:az-AZ": "dceaaeacc7c7ebdf1e5e76764150369b287bfc1969b2c8e62932b3082adbae46",
         "rrn:content:energy-drinks:a87efb73-0db7-4115-b761-0e00fedb86e9:az-AZ": "e19d83500caa83800ecc81b55ba8b613b6acb28fb2f6bea63345af1f927ee2f2",
@@ -76,12 +65,6 @@
         "rrn:content:energy-drinks:f900c5b7-d33e-4a8e-a186-5cee5bd291a1:az-AZ": "7c511bb7868df16dacf66b88c42ef3e064e6e4edcd91be05ad4ebc759ddf405c"
     },
     "_normalized_editions": {
-        "rrn:content:energy-drinks:2617ce8e-0aa4-48aa-b0ee-735367f31eff:az-AZ": {
-            "name": "The Red Edition",
-            "flavor": "Watermelon",
-            "flavor_description": "Red Bull Red Edition with Watermelon taste",
-            "sugarfree": false
-        },
         "rrn:content:energy-drinks:7b350335-d4f3-419d-9a00-ad1ef9bfe111:az-AZ": {
             "name": "The Blue Edition",
             "flavor": "Forest Fruits",

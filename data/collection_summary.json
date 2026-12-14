@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "collection_date": "2026-12-07T00:53:01.264486+00:00",
+        "collection_date": "2026-12-14T22:47:37.524593+00:00",
         "total_countries": 63,
         "changes_detected": [],
         "successful_countries": 63,
@@ -53,7 +53,7 @@
                 "az-az"
             ],
             "flag_code": "AZ",
-            "editions_count": 6,
+            "editions_count": 5,
             "data_file": "az-az.json"
         },
         "Belgium": {
@@ -308,7 +308,7 @@
                 "ke-en"
             ],
             "flag_code": "KE",
-            "editions_count": 4,
+            "editions_count": 5,
             "data_file": "ke-en.json"
         },
         "Korea": {
@@ -399,7 +399,7 @@
                 "mk-mk"
             ],
             "flag_code": "MK",
-            "editions_count": 6,
+            "editions_count": 7,
             "data_file": "mk-mk.json"
         },
         "Norway": {
