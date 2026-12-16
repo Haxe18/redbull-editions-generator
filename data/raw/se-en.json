@@ -920,67 +920,6 @@
             }
         },
         {
-            "id": "rrn:content:energy-drinks:e996845a-a204-4d07-a842-ddf12dbe0280:sv-SE",
-            "header_data": {
-                "content": {
-                    "title": "Cherry Edition"
-                },
-                "media": {
-                    "mainImage": {
-                        "imageEssence": {
-                            "imageURL": "https://img.redbull.com/images/{op}/redbullcom/2026/8/14/hptshtcik24hwqdvfchd/red-bull-cherry-edition-image",
-                            "predominantColors": [
-                                {
-                                    "hexColorCode": "#EFF1F1",
-                                    "percentage": 15.8
-                                },
-                                {
-                                    "hexColorCode": "#FBF8F9",
-                                    "percentage": 7.5
-                                },
-                                {
-                                    "hexColorCode": "#D61F44",
-                                    "percentage": 5.1
-                                },
-                                {
-                                    "hexColorCode": "#E7556E",
-                                    "percentage": 2.8
-                                },
-                                {
-                                    "hexColorCode": "#FCFCFB",
-                                    "percentage": 1.8
-                                },
-                                {
-                                    "hexColorCode": "#EEF2F1",
-                                    "percentage": 0.7
-                                }
-                            ]
-                        },
-                        "altText": "Red Bull Cherry Edition - Image"
-                    }
-                },
-                "reference": {
-                    "externalUrl": "https://www.redbull.com/se-sv/energydrink/products/red-bull-cherry-edition"
-                }
-            },
-            "graphql_data": {
-                "data": {
-                    "flavour": "Cherry Sakura",
-                    "standfirst": "Red Bull Cherry Edition ger dig viiingar med smak av körsbär och sakura med avslutande noter av mandel.",
-                    "brandingHexColorCode": "#52abd6",
-                    "image": {
-                        "altText": "Red Bull Cherry Edition - Image",
-                        "imageEssence": {
-                            "imageURL": "https://img.redbull.com/images/{op}/redbullcom/2026/8/14/hptshtcik24hwqdvfchd/red-bull-cherry-edition-image"
-                        }
-                    },
-                    "reference": {
-                        "externalUrl": "https://www.redbull.com/se-sv/energydrink/products/red-bull-cherry-edition"
-                    }
-                }
-            }
-        },
-        {
             "id": "rrn:content:energy-drinks:f0502df1-3142-402a-9af8-1344c8bf794e:en-SE",
             "header_data": {
                 "content": {
@@ -1119,5 +1058,5 @@
             }
         }
     ],
-    "collection_timestamp": "2026-10-19T23:32:01.744434+00:00"
+    "collection_timestamp": "2026-12-16T01:23:29.336630+00:00"
 }

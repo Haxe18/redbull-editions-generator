@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "collection_date": "2026-12-14T22:47:37.524593+00:00",
+        "collection_date": "2026-12-16T01:26:50.942871+00:00",
         "total_countries": 63,
         "changes_detected": [],
         "successful_countries": 63,
@@ -308,7 +308,7 @@
                 "ke-en"
             ],
             "flag_code": "KE",
-            "editions_count": 5,
+            "editions_count": 4,
             "data_file": "ke-en.json"
         },
         "Korea": {
@@ -526,7 +526,7 @@
                 "se-sv"
             ],
             "flag_code": "SE",
-            "editions_count": 18,
+            "editions_count": 17,
             "data_file": "se-en.json"
         },
         "Switzerland": {
