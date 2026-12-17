@@ -207,6 +207,67 @@
             }
         },
         {
+            "id": "rrn:content:energy-drinks:9ed8b16c-83bf-4802-b0d4-fd276f9a5bf7:mk-MK",
+            "header_data": {
+                "content": {
+                    "title": "Winter Edition"
+                },
+                "media": {
+                    "mainImage": {
+                        "imageEssence": {
+                            "imageURL": "https://img.redbull.com/images/{op}/redbullcom/2026/12/17/va152ly06mamcsbr8w20/red-bull-winter-edition",
+                            "predominantColors": [
+                                {
+                                    "hexColorCode": "#B8C85F",
+                                    "percentage": 18.9
+                                },
+                                {
+                                    "hexColorCode": "#B1C561",
+                                    "percentage": 5.6
+                                },
+                                {
+                                    "hexColorCode": "#D9E0E7",
+                                    "percentage": 4.1
+                                },
+                                {
+                                    "hexColorCode": "#C9D0DD",
+                                    "percentage": 3.4
+                                },
+                                {
+                                    "hexColorCode": "#A7BC1C",
+                                    "percentage": 0.9
+                                },
+                                {
+                                    "hexColorCode": "#D3DCB6",
+                                    "percentage": 0.6
+                                }
+                            ]
+                        },
+                        "altText": "Red Bull Winter Edition"
+                    }
+                },
+                "reference": {
+                    "externalUrl": "https://www.redbull.com/mk-mk/energydrink/products/red-bull-winter-edition"
+                }
+            },
+            "graphql_data": {
+                "data": {
+                    "flavour": "Ф'стак & Бобинки",
+                    "standfirst": "The Red Bull Winter Edition со вкус на ф'стак и бобинки, избалансиран со комбинација од карамела и суптилни јаткасти и кремасти ноти.",
+                    "brandingHexColorCode": "#0a1c43",
+                    "image": {
+                        "altText": "Red Bull Winter Edition",
+                        "imageEssence": {
+                            "imageURL": "https://img.redbull.com/images/{op}/redbullcom/2026/12/17/va152ly06mamcsbr8w20/red-bull-winter-edition"
+                        }
+                    },
+                    "reference": {
+                        "externalUrl": "https://www.redbull.com/mk-mk/energydrink/products/red-bull-winter-edition"
+                    }
+                }
+            }
+        },
+        {
             "id": "rrn:content:energy-drinks:a87efb73-0db7-4115-b761-0e00fedb86e9:mk-MK",
             "header_data": {
                 "content": {
@@ -325,67 +386,6 @@
             }
         },
         {
-            "id": "rrn:content:energy-drinks:e527f999-b4f8-4204-8bae-c2c6caf33dcc:mk-MK",
-            "header_data": {
-                "content": {
-                    "title": "Summer Edition"
-                },
-                "media": {
-                    "mainImage": {
-                        "imageEssence": {
-                            "imageURL": "https://img.redbull.com/images/{op}/redbullcom/2026/5/29/mbgkpjjijgagka3j9eih/red-bull-summer-edition",
-                            "predominantColors": [
-                                {
-                                    "hexColorCode": "#E5D866",
-                                    "percentage": 21.4
-                                },
-                                {
-                                    "hexColorCode": "#DECC25",
-                                    "percentage": 4.4
-                                },
-                                {
-                                    "hexColorCode": "#D8E0E7",
-                                    "percentage": 3.5
-                                },
-                                {
-                                    "hexColorCode": "#BFC8D5",
-                                    "percentage": 2.5
-                                },
-                                {
-                                    "hexColorCode": "#927C5D",
-                                    "percentage": 1.1
-                                },
-                                {
-                                    "hexColorCode": "#BCA975",
-                                    "percentage": 0.6
-                                }
-                            ]
-                        },
-                        "altText": "Red Bull Summer Edition"
-                    }
-                },
-                "reference": {
-                    "externalUrl": "https://www.redbull.com/mk-mk/energydrink/products/red-bull-summer-edition"
-                }
-            },
-            "graphql_data": {
-                "data": {
-                    "flavour": "Citrus Zest",
-                    "standfirst": "The Red Bull Summer Edition ти дава крииилја со  освежителниот вкус на судачи и лимета. ",
-                    "brandingHexColorCode": "#f2e853",
-                    "image": {
-                        "altText": "Red Bull Summer Edition",
-                        "imageEssence": {
-                            "imageURL": "https://img.redbull.com/images/{op}/redbullcom/2026/5/29/mbgkpjjijgagka3j9eih/red-bull-summer-edition"
-                        }
-                    },
-                    "reference": {
-                        "externalUrl": "https://www.redbull.com/mk-mk/energydrink/products/red-bull-summer-edition"
-                    }
-                }
-            }
-        },
-        {
             "id": "rrn:content:energy-drinks:ee07f546-521b-51a8-8c34-537a0c6d49af:mk-MK",
             "header_data": {
                 "content": {
@@ -459,5 +459,5 @@
             }
         }
     ],
-    "collection_timestamp": "2026-12-14T22:38:35.477475+00:00"
+    "collection_timestamp": "2026-12-17T11:52:57.082140+00:00"
 }

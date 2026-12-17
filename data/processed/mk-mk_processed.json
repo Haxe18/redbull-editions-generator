@@ -32,6 +32,16 @@
             "product_url": "https://www.redbull.com/mk-mk/energydrink/products/red-bull-energy-drink"
         },
         {
+            "name": "The Winter Edition",
+            "flavor": "Pistachio-Bobinka",
+            "flavor_description": "The Red Bull Winter Edition with a taste of Pistachio and bobinka, balanced with a combination of caramel and subtle nutty and creamy notes",
+            "sugarfree": false,
+            "color": "#0a1c43",
+            "image_url": "https://img.redbull.com/images/e_trim:1:transparent/c_limit,w_800,h_800/bo_5px_solid_rgb:00000000/redbullcom/2026/12/17/va152ly06mamcsbr8w20/red-bull-winter-edition",
+            "alt_text": "Red Bull Winter Edition",
+            "product_url": "https://www.redbull.com/mk-mk/energydrink/products/red-bull-winter-edition"
+        },
+        {
             "name": "Energy Drink Sugarfree",
             "flavor": "Sugarfree",
             "flavor_description": "Wings without sugar: Red Bull Sugarfree is Red Bull Energy Drink without sugar",
@@ -52,16 +62,6 @@
             "product_url": "https://www.redbull.com/mk-mk/energydrink/products/red-bull-peach-edition"
         },
         {
-            "name": "The Summer Edition",
-            "flavor": "Citrus Zest",
-            "flavor_description": "The Red Bull Summer Edition gives you wings with the refreshing taste of citrus and lime",
-            "sugarfree": false,
-            "color": "#f2e853",
-            "image_url": "https://img.redbull.com/images/e_trim:1:transparent/c_limit,w_800,h_800/bo_5px_solid_rgb:00000000/redbullcom/2026/5/29/mbgkpjjijgagka3j9eih/red-bull-summer-edition",
-            "alt_text": "Red Bull Summer Edition",
-            "product_url": "https://www.redbull.com/mk-mk/energydrink/products/red-bull-summer-edition"
-        },
-        {
             "name": "The Cherry Edition Sugarfree",
             "flavor": "Cherry Sakura",
             "flavor_description": "Red Bull Cherry Edition: The energy drink with a taste of Cherry and notes of almond and Cherry Blossom",
@@ -73,25 +73,25 @@
         }
     ],
     "flag_url": "https://rbds-static.redbull.com/@cosmos/foundation/latest/flags/cosmos-flag-MK.svg",
-    "_raw_hash": "49e1dd61c6e516b465bd0c0437506fa472bda7a968e745fdc2c5f74fa9a420de",
+    "_raw_hash": "4e3b2a885d9cc206c822d9e4db37b679e7a522a4ea3d9e1bddad8916f9843519",
     "_corrections_hash": "982b5b28b87baea40f4f39c3e726c7b61b20879c29dddd066545058b6a687914",
     "_flavors_hash": "38240f194dedaaa275e06f0512b1642eb3cd8b1df23ed8e968588c634771c0cd",
     "_translated_editions": [
         {
-            "edition_id": "rrn:content:energy-drinks:ee07f546-521b-51a8-8c34-537a0c6d49af:mk-MK",
-            "name": "The Cherry Edition Sugarfree",
-            "flavor": "Cherry Sakura",
-            "description": "Red Bull Cherry Edition: The energy drink with a taste of cherry and notes of almond and cherry blossom.",
-            "product_url": "https://www.redbull.com/mk-mk/energydrink/products/red-bull-cherry-edition-sugarfree"
+            "edition_id": "rrn:content:energy-drinks:9ed8b16c-83bf-4802-b0d4-fd276f9a5bf7:mk-MK",
+            "name": "The Winter Edition",
+            "flavor": "Pistachio & Bobinka",
+            "description": "The Red Bull Winter Edition with a taste of pistachio and bobinka, balanced with a combination of caramel and subtle nutty and creamy notes.",
+            "product_url": "https://www.redbull.com/mk-mk/energydrink/products/red-bull-winter-edition"
         }
     ],
     "_edition_fingerprints": {
         "rrn:content:energy-drinks:2617ce8e-0aa4-48aa-b0ee-735367f31eff:mk-MK": "1049a6f1d89ca4ed159b5431db09c5f18b18cea1cbe4ef171537678103eaaf07",
         "rrn:content:energy-drinks:5436c81e-e0b1-4f5f-9ae2-85046d74ccad:mk-MK": "4cf82496652ab8841f48dde7a8285983c62270d892f273c2af9e31f3abad3986",
         "rrn:content:energy-drinks:82e096b8-cdbe-425f-ab64-9908419911af:mk-MK": "a5ee400e5e04576db305da5572a46f44c476376c42879be9f1bba3c18977e3d5",
+        "rrn:content:energy-drinks:9ed8b16c-83bf-4802-b0d4-fd276f9a5bf7:mk-MK": "4ebbdca176401062906fa7b42b85ae9497ee5374dad6623c9e6de05421e60288",
         "rrn:content:energy-drinks:a87efb73-0db7-4115-b761-0e00fedb86e9:mk-MK": "baa6233f8a0efcb9671fd7258620484ec56abc5e9d81ff253fddb999c7796089",
         "rrn:content:energy-drinks:c55e5804-ce3c-4289-8d89-930b6d678501:mk-MK": "d5b4e29e21fb2dc051b375e4fe547193dfa3055ad76ca9c6f113c1105918213f",
-        "rrn:content:energy-drinks:e527f999-b4f8-4204-8bae-c2c6caf33dcc:mk-MK": "4013e944f6bf3837c465cdec33d7ddd9af87b2e57d52e6276344647169f55ad8",
         "rrn:content:energy-drinks:ee07f546-521b-51a8-8c34-537a0c6d49af:mk-MK": "cf2790ae2a5b95f37e8484bda3b3ebbcf1137072ba300d2d2ff7f6873bb03fff"
     },
     "_normalized_editions": {
@@ -113,6 +113,12 @@
             "flavor_description": "Red Bull Energy Drink is appreciated worldwide by top athletes, students, and in many demanding professions as well as during driving",
             "sugarfree": false
         },
+        "rrn:content:energy-drinks:9ed8b16c-83bf-4802-b0d4-fd276f9a5bf7:mk-MK": {
+            "name": "The Winter Edition",
+            "flavor": "Pistachio-Bobinka",
+            "flavor_description": "The Red Bull Winter Edition with a taste of Pistachio and bobinka, balanced with a combination of caramel and subtle nutty and creamy notes",
+            "sugarfree": false
+        },
         "rrn:content:energy-drinks:a87efb73-0db7-4115-b761-0e00fedb86e9:mk-MK": {
             "name": "Energy Drink Sugarfree",
             "flavor": "Sugarfree",
@@ -123,12 +129,6 @@
             "name": "The Peach Edition",
             "flavor": "White Peach",
             "flavor_description": "The Red Bull Peach Edition offers you true enjoyment with the summer taste of White Peach. Enjoy the taste of summer!",
-            "sugarfree": false
-        },
-        "rrn:content:energy-drinks:e527f999-b4f8-4204-8bae-c2c6caf33dcc:mk-MK": {
-            "name": "The Summer Edition",
-            "flavor": "Citrus Zest",
-            "flavor_description": "The Red Bull Summer Edition gives you wings with the refreshing taste of citrus and lime",
             "sugarfree": false
         },
         "rrn:content:energy-drinks:ee07f546-521b-51a8-8c34-537a0c6d49af:mk-MK": {
