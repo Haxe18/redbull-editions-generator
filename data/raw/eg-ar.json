@@ -142,59 +142,6 @@
             }
         },
         {
-            "id": "rrn:content:energy-drinks:2b3e7c7e-5b79-4e5f-8d41-88abc9c5d5dd:ar-EG",
-            "header_data": {
-                "content": {
-                    "title": "الإصدار الصيفي"
-                },
-                "media": {
-                    "mainImage": {
-                        "imageEssence": {
-                            "imageURL": "https://img.redbull.com/images/{op}/redbullcom/2026/6/11/hyukbucpe3toct6yerqr/red-bull-the-summer-edition-image",
-                            "predominantColors": [
-                                {
-                                    "hexColorCode": "#E25C94",
-                                    "percentage": 16.6
-                                },
-                                {
-                                    "hexColorCode": "#D32670",
-                                    "percentage": 9.5
-                                },
-                                {
-                                    "hexColorCode": "#D9E4EA",
-                                    "percentage": 5.3
-                                },
-                                {
-                                    "hexColorCode": "#C1C8D3",
-                                    "percentage": 2.4
-                                }
-                            ]
-                        },
-                        "altText": "Red Bull Summer Edition White Peach - Image"
-                    }
-                },
-                "reference": {
-                    "externalUrl": "https://www.redbull.com/eg-ar/energydrink/products/red-bull-summer-edition"
-                }
-            },
-            "graphql_data": {
-                "data": {
-                    "flavour": "Juneberry",
-                    "standfirst": "The Red Bull Summer Edition with the extraordinary taste of Cherry and Wild berries.",
-                    "brandingHexColorCode": "#0072ce",
-                    "image": {
-                        "altText": "Red Bull Summer Edition White Peach - Image",
-                        "imageEssence": {
-                            "imageURL": "https://img.redbull.com/images/{op}/redbullcom/2026/6/11/hyukbucpe3toct6yerqr/red-bull-the-summer-edition-image"
-                        }
-                    },
-                    "reference": {
-                        "externalUrl": "https://www.redbull.com/eg-ar/energydrink/products/red-bull-summer-edition"
-                    }
-                }
-            }
-        },
-        {
             "id": "rrn:content:energy-drinks:82e096b8-cdbe-425f-ab64-9908419911af:ar-EG",
             "header_data": {
                 "content": {
@@ -263,6 +210,59 @@
                     },
                     "reference": {
                         "externalUrl": "https://www.redbull.com/eg-ar/energydrink"
+                    }
+                }
+            }
+        },
+        {
+            "id": "rrn:content:energy-drinks:9ed8b16c-83bf-4802-b0d4-fd276f9a5bf7:ar-EG",
+            "header_data": {
+                "content": {
+                    "title": "إصدار الشتاء"
+                },
+                "media": {
+                    "mainImage": {
+                        "imageEssence": {
+                            "imageURL": "https://img.redbull.com/images/{op}/redbullcom/2026/12/17/nsiitp1kjtpljejxjfgf/the-winter-edition",
+                            "predominantColors": [
+                                {
+                                    "hexColorCode": "#9A7BDD",
+                                    "percentage": 25.5
+                                },
+                                {
+                                    "hexColorCode": "#BFC3D6",
+                                    "percentage": 3.9
+                                },
+                                {
+                                    "hexColorCode": "#D9E1E8",
+                                    "percentage": 3.9
+                                },
+                                {
+                                    "hexColorCode": "#E6F1E8",
+                                    "percentage": 0.8
+                                }
+                            ]
+                        },
+                        "altText": "Winter Edition"
+                    }
+                },
+                "reference": {
+                    "externalUrl": "https://www.redbull.com/eg-ar/energydrink/products/red-bull-winter-edition"
+                }
+            },
+            "graphql_data": {
+                "data": {
+                    "flavour": "Pomelo",
+                    "standfirst": "ريد بُل إصدار الشتاء بيقدم طعم البوميلو ",
+                    "brandingHexColorCode": "#7d62ce",
+                    "image": {
+                        "altText": "Winter Edition",
+                        "imageEssence": {
+                            "imageURL": "https://img.redbull.com/images/{op}/redbullcom/2026/12/17/nsiitp1kjtpljejxjfgf/the-winter-edition"
+                        }
+                    },
+                    "reference": {
+                        "externalUrl": "https://www.redbull.com/eg-ar/energydrink/products/red-bull-winter-edition"
                     }
                 }
             }
@@ -394,5 +394,5 @@
             }
         }
     ],
-    "collection_timestamp": "2026-10-19T23:20:21.638683+00:00"
+    "collection_timestamp": "2026-12-18T11:20:19.839842+00:00"
 }

@@ -1,5 +1,5 @@
 # Red Bull Editions Processing Changelog
-## 2026-12-17T12:01:51.342794
+## 2026-12-18T11:36:00.597434
 
 ## Summary
 - **Countries processed:** 1
@@ -9,14 +9,13 @@
 - **Editions added:** 1
 - **Editions updated:** 0
 - **Editions removed:** 1
-- **Corrections applied:** 0
+- **Corrections applied:** 1
 - **Corrections failed:** 0
 
 ## 📝 Unused Corrections
 
 The following corrections were not checked (no matching editions found):
 
-- `1ad9d76b-02ee-462b-a766-13ecb8ac24da`
 - `2b3e7c7e-5b79-4e5f-8d41-88abc9c5d5dd`
 - `41e97cb8-fb1f-41a3-a380-be2a75123e1a`
 - `9484225a-90a3-4082-85c5-b6a189556e5b`
@@ -26,9 +25,9 @@ The following corrections were not checked (no matching editions found):
 
 ## Countries Processed
 
-### North Macedonia
+### Egypt
 #### Added Editions:
-- **The Winter Edition** - Pistachio-Bobinka
+- **The Winter Edition** - Pomelo
 
 #### Removed Editions:
-- **The Summer Edition** - Citrus Zest
+- **The Summer Edition** - Cherry & Wild Berries
