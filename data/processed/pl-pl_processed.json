@@ -32,16 +32,6 @@
             "product_url": "https://www.redbull.com/pl-pl/energydrink/red-bull-zero"
         },
         {
-            "name": "The Festive Edition",
-            "flavor": "Raspberry",
-            "flavor_description": "Red Bull Festive Edition features a taste of iced Raspberry",
-            "sugarfree": false,
-            "color": "#97d5f7",
-            "image_url": "https://img.redbull.com/images/e_trim:1:transparent/c_limit,w_800,h_800/bo_5px_solid_rgb:00000000/redbullcom/2026/10/15/eayplt5shc4ckgaky3lu/red-bull-festive-edition",
-            "alt_text": "Red Bull Festive Edition",
-            "product_url": "https://www.redbull.com/pl-pl/energydrink/products/red-bull-festive-edition"
-        },
-        {
             "name": "The Peach Edition Sugarfree",
             "flavor": "White Peach",
             "flavor_description": "Red Bull Peach Edition Sugarfree offers a taste of White Peach with a note of citrus peel and floral accents",
@@ -153,7 +143,7 @@
         }
     ],
     "flag_url": "https://rbds-static.redbull.com/@cosmos/foundation/latest/flags/cosmos-flag-PL.svg",
-    "_raw_hash": "f161ee21dde28ed0042129291c2d15cf027b548b24a31db5cbaf7814da6c72a4",
+    "_raw_hash": "a93f17dc8e345b7850c7d79ebf2e6a2fe6892cdb379ef8b21103b2b6f3037645",
     "_corrections_hash": "982b5b28b87baea40f4f39c3e726c7b61b20879c29dddd066545058b6a687914",
     "_flavors_hash": "38240f194dedaaa275e06f0512b1642eb3cd8b1df23ed8e968588c634771c0cd",
     "_translated_editions": [],
@@ -161,7 +151,6 @@
         "rrn:content:energy-drinks:252c2121-8871-4996-90dd-06d374834ead:pl-PL": "82d1a975014a081b17e5ecf4fa5faab58a52c7687257b3c5d4df00eef1919048",
         "rrn:content:energy-drinks:41e97cb8-fb1f-41a3-a380-be2a75123e1a:pl-PL": "b78e510bb38b68c163db7bea1dc1d532b47748995e39a36ccebb12c43704491b",
         "rrn:content:energy-drinks:5436c81e-e0b1-4f5f-9ae2-85046d74ccad:pl-PL": "7694217faa89e91e5855ca5052aaae19b17ef14d2d57312842e51d3814448117",
-        "rrn:content:energy-drinks:584d32fd-608b-4f15-9ab0-8e84cb024293:pl-PL": "2f589c3974ca26a799eb6f518fdf6a7189d3a345e060ac4c168c1bf9a044b5b5",
         "rrn:content:energy-drinks:8282d2ca-23af-445d-9d42-5bd621677a78:pl-PL": "874994f5569a08d05c73e5568fd36bffe06d8d9aecbf6b349fa0b2ad95354bf0",
         "rrn:content:energy-drinks:82e096b8-cdbe-425f-ab64-9908419911af:pl-PL": "c69724fb42d347270c66cf68fe224997713acdcbb5489e4a1a3f8fcd139fcaaf",
         "rrn:content:energy-drinks:9c27f2d5-12cd-4185-af07-39c6a41edd74:pl-PL": "881d85284d697df33b33016071a8375d9c237b5997721a9ee89ec9870617f5c4",
@@ -192,12 +181,6 @@
             "flavor": "Zero Sugar",
             "flavor_description": "A calorie-free and sugarfree energy drink",
             "sugarfree": true
-        },
-        "rrn:content:energy-drinks:584d32fd-608b-4f15-9ab0-8e84cb024293:pl-PL": {
-            "name": "The Festive Edition",
-            "flavor": "Raspberry",
-            "flavor_description": "Red Bull Festive Edition features a taste of iced Raspberry",
-            "sugarfree": false
         },
         "rrn:content:energy-drinks:8282d2ca-23af-445d-9d42-5bd621677a78:pl-PL": {
             "name": "The Peach Edition Sugarfree",
