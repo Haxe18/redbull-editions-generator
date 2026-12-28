@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "collection_date": "2026-12-21T13:14:38.802274+00:00",
+        "collection_date": "2026-12-28T14:31:47.655517+00:00",
         "total_countries": 63,
         "changes_detected": [],
         "successful_countries": 63,
@@ -245,7 +245,7 @@
                 "in-hi"
             ],
             "flag_code": "IN",
-            "editions_count": 5,
+            "editions_count": 6,
             "data_file": "in-en.json"
         },
         "Indonesia": {

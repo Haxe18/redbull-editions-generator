@@ -4779,5 +4779,12 @@
         "flavor_description": "Red Bull Cherry Edition: The energy drink with a taste of Cherry and notes of almond and Cherry Blossom",
         "sugarfree": true,
         "fingerprint": "cf2790ae2a5b95f37e8484bda3b3ebbcf1137072ba300d2d2ff7f6873bb03fff"
+    },
+    "rrn:content:energy-drinks:5436c81e-e0b1-4f5f-9ae2-85046d74ccad:en-IN": {
+        "name": "Energy Drink Zero",
+        "flavor": "Zero Sugar",
+        "flavor_description": "Enjoy the taste of Red Bull Zero. Without sugar",
+        "sugarfree": true,
+        "fingerprint": "0f498118df885373f1e98c351ab41ec0ec6a032661e454eb61a9237a7f9d4395"
     }
 }
